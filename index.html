@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dallas Cowboys Invaders Ultimate</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div class="stadium-lights"></div>
+<header class="topbar">
+  <div class="logo">⭐ Dallas Cowboys Invaders Ultimate</div>
+  <div class="stats">
+    <span>Score <b id="score">0</b></span>
+    <span>Lives <b id="lives">3</b></span>
+    <span>Level <b id="level">1</b>/3</span>
+    <span>High Score <b id="highScore">0</b></span>
+  </div>
+</header>
+<main class="shell">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="overlay" class="overlay">
+    <div class="card">
+      <h1>🏈 Dallas Cowboys Invaders</h1>
+      <p>Defend the star against waves of football invaders and boss battles.</p>
+      <p>Desktop: A/D or ←/→ to move, Space to shoot.</p>
+      <p>Mobile: Use the on-screen controls.</p>
+      <button id="startBtn">Kick Off</button>
+    </div>
+  </div>
+</main>
+<div class="mobile-controls">
+  <button id="leftBtn">◀</button>
+  <button id="shootBtn">🏈</button>
+  <button id="rightBtn">▶</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

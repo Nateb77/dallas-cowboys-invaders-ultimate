@@ -1,0 +1,8 @@
+{
+  "name": "Dallas Cowboys Invaders Ultimate",
+  "short_name": "Cowboys Invaders",
+  "theme_color": "#002244",
+  "background_color": "#041120",
+  "display": "standalone",
+  "start_url": "./index.html"
+}
